@@ -1,0 +1,8 @@
+﻿Build started at 7:33 PM...
+1>------ Build started: Project: Assembly-CSharp, Configuration: Debug Any CPU ------
+1>C:\Users\anath\OneDrive\Documents\GitHub\RealGamemain\turbo-octo-robot\Assets\Scripts\WeatherSystem.cs(118,19,118,43): warning CS0414: The field 'WeatherSystem.originalSunIntensityMult' is assigned but its value is never used
+1>  Assembly-CSharp -> C:\Users\anath\OneDrive\Documents\GitHub\RealGamemain\turbo-octo-robot\Temp\bin\Debug\Assembly-CSharp.dll
+2>------ Build started: Project: Assembly-CSharp-Editor, Configuration: Debug Any CPU ------
+2>  Assembly-CSharp-Editor -> C:\Users\anath\OneDrive\Documents\GitHub\RealGamemain\turbo-octo-robot\Temp\bin\Debug\Assembly-CSharp-Editor.dll
+========== Build: 2 succeeded, 0 failed, 0 up-to-date, 0 skipped ==========
+========== Build completed at 7:33 PM and took 00.599 seconds ==========

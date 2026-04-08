@@ -1,0 +1,370 @@
+SerializedObjectNotCreatableException: Object at index 0 is null
+UnityEditor.Editor.CreateSerializedObject () (at <49fcb209645d4ccfb3e373da32345d37>:0)
+UnityEditor.Editor.GetSerializedObjectInternal () (at <49fcb209645d4ccfb3e373da32345d37>:0)
+UnityEditor.Editor.get_serializedObject () (at <49fcb209645d4ccfb3e373da32345d37>:0)
+UnityEditor.Rendering.HighDefinition.SkySettingsEditor.OnEnable () (at ./Library/PackageCache/com.unity.render-pipelines.high-definition@7f3ce09990d6/Editor/Sky/SkySettingsEditor.cs:59)
+UnityEditor.Rendering.HighDefinition.HDRISkyEditor.OnEnable () (at ./Library/PackageCache/com.unity.render-pipelines.high-definition@7f3ce09990d6/Editor/Sky/HDRISky/HDRISkyEditor.cs:85)
+
+SerializedObjectNotCreatableException: Object at index 0 is null
+UnityEditor.Editor.CreateSerializedObject () (at <49fcb209645d4ccfb3e373da32345d37>:0)
+UnityEditor.Editor.GetSerializedObjectInternal () (at <49fcb209645d4ccfb3e373da32345d37>:0)
+UnityEditor.Editor.get_serializedObject () (at <49fcb209645d4ccfb3e373da32345d37>:0)
+UnityEditor.Rendering.VolumeComponentEditor.GetFields (System.Object o, System.Collections.Generic.List`1[T] infos, UnityEditor.SerializedProperty prop) (at ./Library/PackageCache/com.unity.render-pipelines.core@04ab0eefa0c3/Editor/Volume/VolumeComponentEditor.cs:330)
+UnityEditor.Rendering.VolumeComponentEditor.OnEnable () (at ./Library/PackageCache/com.unity.render-pipelines.core@04ab0eefa0c3/Editor/Volume/VolumeComponentEditor.cs:346)
+UnityEditor.Rendering.HighDefinition.VisualEnvironmentEditor.OnEnable () (at ./Library/PackageCache/com.unity.render-pipelines.high-definition@7f3ce09990d6/Editor/Sky/VisualEnvironmentEditor.cs:70)
+
+SerializedObjectNotCreatableException: Object at index 0 is null
+UnityEditor.Editor.CreateSerializedObject () (at <49fcb209645d4ccfb3e373da32345d37>:0)
+UnityEditor.Editor.GetSerializedObjectInternal () (at <49fcb209645d4ccfb3e373da32345d37>:0)
+UnityEditor.Editor.get_serializedObject () (at <49fcb209645d4ccfb3e373da32345d37>:0)
+UnityEditor.Rendering.VolumeComponentEditor.GetFields (System.Object o, System.Collections.Generic.List`1[T] infos, UnityEditor.SerializedProperty prop) (at ./Library/PackageCache/com.unity.render-pipelines.core@04ab0eefa0c3/Editor/Volume/VolumeComponentEditor.cs:330)
+UnityEditor.Rendering.VolumeComponentEditor.OnEnable () (at ./Library/PackageCache/com.unity.render-pipelines.core@04ab0eefa0c3/Editor/Volume/VolumeComponentEditor.cs:346)
+UnityEditor.Rendering.HighDefinition.VisualEnvironmentEditor.OnEnable () (at ./Library/PackageCache/com.unity.render-pipelines.high-definition@7f3ce09990d6/Editor/Sky/VisualEnvironmentEditor.cs:70)
+
+SerializedObjectNotCreatableException: Object at index 0 is null
+UnityEditor.Editor.CreateSerializedObject () (at <49fcb209645d4ccfb3e373da32345d37>:0)
+UnityEditor.Editor.GetSerializedObjectInternal () (at <49fcb209645d4ccfb3e373da32345d37>:0)
+UnityEditor.Editor.get_serializedObject () (at <49fcb209645d4ccfb3e373da32345d37>:0)
+UnityEditor.Rendering.HighDefinition.SkySettingsEditor.OnEnable () (at ./Library/PackageCache/com.unity.render-pipelines.high-definition@7f3ce09990d6/Editor/Sky/SkySettingsEditor.cs:59)
+UnityEditor.Rendering.HighDefinition.HDRISkyEditor.OnEnable () (at ./Library/PackageCache/com.unity.render-pipelines.high-definition@7f3ce09990d6/Editor/Sky/HDRISky/HDRISkyEditor.cs:85)
+
+SerializedObjectNotCreatableException: Object at index 0 is null
+UnityEditor.Editor.CreateSerializedObject () (at <49fcb209645d4ccfb3e373da32345d37>:0)
+UnityEditor.Editor.GetSerializedObjectInternal () (at <49fcb209645d4ccfb3e373da32345d37>:0)
+UnityEditor.Editor.get_serializedObject () (at <49fcb209645d4ccfb3e373da32345d37>:0)
+UnityEditor.Rendering.HighDefinition.SkySettingsEditor.OnEnable () (at ./Library/PackageCache/com.unity.render-pipelines.high-definition@7f3ce09990d6/Editor/Sky/SkySettingsEditor.cs:59)
+UnityEditor.Rendering.HighDefinition.PhysicallyBasedSkyEditor.OnEnable () (at ./Library/PackageCache/com.unity.render-pipelines.high-definition@7f3ce09990d6/Editor/Sky/PhysicallyBasedSky/PhysicallyBasedSkyEditor.cs:57)
+
+SerializedObjectNotCreatableException: Object at index 0 is null
+UnityEditor.Editor.CreateSerializedObject () (at <49fcb209645d4ccfb3e373da32345d37>:0)
+UnityEditor.Editor.GetSerializedObjectInternal () (at <49fcb209645d4ccfb3e373da32345d37>:0)
+UnityEditor.Editor.get_serializedObject () (at <49fcb209645d4ccfb3e373da32345d37>:0)
+UnityEditor.Rendering.HighDefinition.SkySettingsEditor.OnEnable () (at ./Library/PackageCache/com.unity.render-pipelines.high-definition@7f3ce09990d6/Editor/Sky/SkySettingsEditor.cs:59)
+UnityEditor.Rendering.HighDefinition.PhysicallyBasedSkyEditor.OnEnable () (at ./Library/PackageCache/com.unity.render-pipelines.high-definition@7f3ce09990d6/Editor/Sky/PhysicallyBasedSky/PhysicallyBasedSkyEditor.cs:57)
+
+SerializedObjectNotCreatableException: Object at index 0 is null
+UnityEditor.Editor.CreateSerializedObject () (at <49fcb209645d4ccfb3e373da32345d37>:0)
+UnityEditor.Editor.GetSerializedObjectInternal () (at <49fcb209645d4ccfb3e373da32345d37>:0)
+UnityEditor.Editor.get_serializedObject () (at <49fcb209645d4ccfb3e373da32345d37>:0)
+UnityEditor.Rendering.HighDefinition.FogEditor.OnEnable () (at ./Library/PackageCache/com.unity.render-pipelines.high-definition@7f3ce09990d6/Editor/Sky/AtmosphericScattering/FogEditor.cs:49)
+
+SerializedObjectNotCreatableException: Object at index 0 is null
+UnityEditor.Editor.CreateSerializedObject () (at <49fcb209645d4ccfb3e373da32345d37>:0)
+UnityEditor.Editor.GetSerializedObjectInternal () (at <49fcb209645d4ccfb3e373da32345d37>:0)
+UnityEditor.Editor.get_serializedObject () (at <49fcb209645d4ccfb3e373da32345d37>:0)
+UnityEditor.Rendering.HighDefinition.FogEditor.OnEnable () (at ./Library/PackageCache/com.unity.render-pipelines.high-definition@7f3ce09990d6/Editor/Sky/AtmosphericScattering/FogEditor.cs:49)
+
+SerializedObjectNotCreatableException: Object at index 0 is null
+UnityEditor.Editor.CreateSerializedObject () (at <49fcb209645d4ccfb3e373da32345d37>:0)
+UnityEditor.Editor.GetSerializedObjectInternal () (at <49fcb209645d4ccfb3e373da32345d37>:0)
+UnityEditor.Editor.get_serializedObject () (at <49fcb209645d4ccfb3e373da32345d37>:0)
+UnityEditor.Rendering.VolumeComponentEditor.GetFields (System.Object o, System.Collections.Generic.List`1[T] infos, UnityEditor.SerializedProperty prop) (at ./Library/PackageCache/com.unity.render-pipelines.core@04ab0eefa0c3/Editor/Volume/VolumeComponentEditor.cs:330)
+UnityEditor.Rendering.VolumeComponentEditor.OnEnable () (at ./Library/PackageCache/com.unity.render-pipelines.core@04ab0eefa0c3/Editor/Volume/VolumeComponentEditor.cs:346)
+UnityEditor.Rendering.HighDefinition.VisualEnvironmentEditor.OnEnable () (at ./Library/PackageCache/com.unity.render-pipelines.high-definition@7f3ce09990d6/Editor/Sky/VisualEnvironmentEditor.cs:70)
+
+SerializedObjectNotCreatableException: Object at index 0 is null
+UnityEditor.Editor.CreateSerializedObject () (at <49fcb209645d4ccfb3e373da32345d37>:0)
+UnityEditor.Editor.GetSerializedObjectInternal () (at <49fcb209645d4ccfb3e373da32345d37>:0)
+UnityEditor.Editor.get_serializedObject () (at <49fcb209645d4ccfb3e373da32345d37>:0)
+UnityEditor.Rendering.HighDefinition.SkySettingsEditor.OnEnable () (at ./Library/PackageCache/com.unity.render-pipelines.high-definition@7f3ce09990d6/Editor/Sky/SkySettingsEditor.cs:59)
+UnityEditor.Rendering.HighDefinition.HDRISkyEditor.OnEnable () (at ./Library/PackageCache/com.unity.render-pipelines.high-definition@7f3ce09990d6/Editor/Sky/HDRISky/HDRISkyEditor.cs:85)
+
+SerializedObjectNotCreatableException: Object at index 0 is null
+UnityEditor.Editor.CreateSerializedObject () (at <49fcb209645d4ccfb3e373da32345d37>:0)
+UnityEditor.Editor.GetSerializedObjectInternal () (at <49fcb209645d4ccfb3e373da32345d37>:0)
+UnityEditor.Editor.get_serializedObject () (at <49fcb209645d4ccfb3e373da32345d37>:0)
+UnityEditor.Rendering.HighDefinition.ExposureEditor.OnEnable () (at ./Library/PackageCache/com.unity.render-pipelines.high-definition@7f3ce09990d6/Editor/PostProcessing/ExposureEditor.cs:46)
+
+SerializedObjectNotCreatableException: Object at index 0 is null
+UnityEditor.Editor.CreateSerializedObject () (at <49fcb209645d4ccfb3e373da32345d37>:0)
+UnityEditor.Editor.GetSerializedObjectInternal () (at <49fcb209645d4ccfb3e373da32345d37>:0)
+UnityEditor.Editor.get_serializedObject () (at <49fcb209645d4ccfb3e373da32345d37>:0)
+UnityEditor.Rendering.HighDefinition.ExposureEditor.OnEnable () (at ./Library/PackageCache/com.unity.render-pipelines.high-definition@7f3ce09990d6/Editor/PostProcessing/ExposureEditor.cs:46)
+
+SerializedObjectNotCreatableException: Object at index 0 is null
+UnityEditor.Editor.CreateSerializedObject () (at <49fcb209645d4ccfb3e373da32345d37>:0)
+UnityEditor.Editor.GetSerializedObjectInternal () (at <49fcb209645d4ccfb3e373da32345d37>:0)
+UnityEditor.Editor.get_serializedObject () (at <49fcb209645d4ccfb3e373da32345d37>:0)
+UnityEditor.Rendering.HighDefinition.SkySettingsEditor.OnEnable () (at ./Library/PackageCache/com.unity.render-pipelines.high-definition@7f3ce09990d6/Editor/Sky/SkySettingsEditor.cs:59)
+UnityEditor.Rendering.HighDefinition.PhysicallyBasedSkyEditor.OnEnable () (at ./Library/PackageCache/com.unity.render-pipelines.high-definition@7f3ce09990d6/Editor/Sky/PhysicallyBasedSky/PhysicallyBasedSkyEditor.cs:57)
+
+MissingReferenceException: The variable m_Targets of GameObjectInspector doesn't exist anymore.
+You probably need to reassign the m_Targets variable of the 'GameObjectInspector' script in the inspector. Parameter name: componentOrGameObject
+UnityEngine.Object+MarshalledUnityObject.TryThrowEditorNullExceptionObject (UnityEngine.Object unityObj, System.String parameterName) (at <dc764b59c049482b93bebc78a7e33a04>:0)
+UnityEngine.Bindings.ThrowHelper.ThrowArgumentNullException (System.Object obj, System.String parameterName) (at <dc764b59c049482b93bebc78a7e33a04>:0)
+UnityEditor.PrefabUtility.IsPartOfVariantPrefab (UnityEngine.Object componentOrGameObject) (at <49fcb209645d4ccfb3e373da32345d37>:0)
+UnityEditor.GameObjectInspector.OnEnable () (at <49fcb209645d4ccfb3e373da32345d37>:0)
+
+SerializedObjectNotCreatableException: Object at index 0 is null
+UnityEditor.Editor.CreateSerializedObject () (at <49fcb209645d4ccfb3e373da32345d37>:0)
+UnityEditor.Editor.GetSerializedObjectInternal () (at <49fcb209645d4ccfb3e373da32345d37>:0)
+UnityEditor.Editor.get_serializedObject () (at <49fcb209645d4ccfb3e373da32345d37>:0)
+UnityEditor.Rendering.HighDefinition.SkySettingsEditor.OnEnable () (at ./Library/PackageCache/com.unity.render-pipelines.high-definition@7f3ce09990d6/Editor/Sky/SkySettingsEditor.cs:59)
+UnityEditor.Rendering.HighDefinition.HDRISkyEditor.OnEnable () (at ./Library/PackageCache/com.unity.render-pipelines.high-definition@7f3ce09990d6/Editor/Sky/HDRISky/HDRISkyEditor.cs:85)
+
+SerializedObjectNotCreatableException: Object at index 0 is null
+UnityEditor.Editor.CreateSerializedObject () (at <49fcb209645d4ccfb3e373da32345d37>:0)
+UnityEditor.Editor.GetSerializedObjectInternal () (at <49fcb209645d4ccfb3e373da32345d37>:0)
+UnityEditor.Editor.get_serializedObject () (at <49fcb209645d4ccfb3e373da32345d37>:0)
+UnityEditor.Rendering.HighDefinition.SkySettingsEditor.OnEnable () (at ./Library/PackageCache/com.unity.render-pipelines.high-definition@7f3ce09990d6/Editor/Sky/SkySettingsEditor.cs:59)
+UnityEditor.Rendering.HighDefinition.HDRISkyEditor.OnEnable () (at ./Library/PackageCache/com.unity.render-pipelines.high-definition@7f3ce09990d6/Editor/Sky/HDRISky/HDRISkyEditor.cs:85)
+
+SerializedObjectNotCreatableException: Object at index 0 is null
+UnityEditor.Editor.CreateSerializedObject () (at <49fcb209645d4ccfb3e373da32345d37>:0)
+UnityEditor.Editor.GetSerializedObjectInternal () (at <49fcb209645d4ccfb3e373da32345d37>:0)
+UnityEditor.Editor.get_serializedObject () (at <49fcb209645d4ccfb3e373da32345d37>:0)
+UnityEditor.Rendering.HighDefinition.SkySettingsEditor.OnEnable () (at ./Library/PackageCache/com.unity.render-pipelines.high-definition@7f3ce09990d6/Editor/Sky/SkySettingsEditor.cs:59)
+UnityEditor.Rendering.HighDefinition.HDRISkyEditor.OnEnable () (at ./Library/PackageCache/com.unity.render-pipelines.high-definition@7f3ce09990d6/Editor/Sky/HDRISky/HDRISkyEditor.cs:85)
+
+SerializedObjectNotCreatableException: Object at index 0 is null
+UnityEditor.Editor.CreateSerializedObject () (at <49fcb209645d4ccfb3e373da32345d37>:0)
+UnityEditor.Editor.GetSerializedObjectInternal () (at <49fcb209645d4ccfb3e373da32345d37>:0)
+UnityEditor.Editor.get_serializedObject () (at <49fcb209645d4ccfb3e373da32345d37>:0)
+UnityEditor.Rendering.HighDefinition.FogEditor.OnEnable () (at ./Library/PackageCache/com.unity.render-pipelines.high-definition@7f3ce09990d6/Editor/Sky/AtmosphericScattering/FogEditor.cs:49)
+
+SerializedObjectNotCreatableException: Object at index 0 is null
+UnityEditor.Editor.CreateSerializedObject () (at <49fcb209645d4ccfb3e373da32345d37>:0)
+UnityEditor.Editor.GetSerializedObjectInternal () (at <49fcb209645d4ccfb3e373da32345d37>:0)
+UnityEditor.Editor.get_serializedObject () (at <49fcb209645d4ccfb3e373da32345d37>:0)
+UnityEditor.TransformInspector.OnEnable () (at <49fcb209645d4ccfb3e373da32345d37>:0)
+
+SerializedObjectNotCreatableException: Object at index 0 is null
+UnityEditor.Editor.CreateSerializedObject () (at <49fcb209645d4ccfb3e373da32345d37>:0)
+UnityEditor.Editor.GetSerializedObjectInternal () (at <49fcb209645d4ccfb3e373da32345d37>:0)
+UnityEditor.Editor.get_serializedObject () (at <49fcb209645d4ccfb3e373da32345d37>:0)
+UnityEditor.Rendering.HighDefinition.ExposureEditor.OnEnable () (at ./Library/PackageCache/com.unity.render-pipelines.high-definition@7f3ce09990d6/Editor/PostProcessing/ExposureEditor.cs:46)
+
+SerializedObjectNotCreatableException: Object at index 0 is null
+UnityEditor.Editor.CreateSerializedObject () (at <49fcb209645d4ccfb3e373da32345d37>:0)
+UnityEditor.Editor.GetSerializedObjectInternal () (at <49fcb209645d4ccfb3e373da32345d37>:0)
+UnityEditor.Editor.get_serializedObject () (at <49fcb209645d4ccfb3e373da32345d37>:0)
+UnityEditor.Rendering.HighDefinition.SkySettingsEditor.OnEnable () (at ./Library/PackageCache/com.unity.render-pipelines.high-definition@7f3ce09990d6/Editor/Sky/SkySettingsEditor.cs:59)
+UnityEditor.Rendering.HighDefinition.HDRISkyEditor.OnEnable () (at ./Library/PackageCache/com.unity.render-pipelines.high-definition@7f3ce09990d6/Editor/Sky/HDRISky/HDRISkyEditor.cs:85)
+
+=== [DEBUG] DayNightController.Start() called ===
+UnityEngine.Debug:Log (object)
+DayNightCycleController:Start () (at Assets/Scripts/DayNightCycleController.cs:123)
+
+[DEBUG] Found Procedural Day Night Sky settings in Volume Profile
+UnityEngine.Debug:Log (object)
+DayNightCycleController:Start () (at Assets/Scripts/DayNightCycleController.cs:154)
+
+=== [DEBUG] DayNightController.Start() completed ===
+UnityEngine.Debug:Log (object)
+DayNightCycleController:Start () (at Assets/Scripts/DayNightCycleController.cs:171)
+
+InvalidOperationException: You are trying to read Input using the UnityEngine.Input class, but you have switched active Input handling to Input System package in Player Settings.
+UnityEngine.Internal.InputUnsafeUtility.GetAxis (System.String axisName) (at <bb2309881ca84e6d8dece79bc84459be>:0)
+UnityEngine.Input.GetAxis (System.String axisName) (at <bb2309881ca84e6d8dece79bc84459be>:0)
+DebugFirstPersonController.HandleLook () (at Assets/Scripts/DebugFirstPersonController.cs:67)
+DebugFirstPersonController.Update () (at Assets/Scripts/DebugFirstPersonController.cs:50)
+
+[ProceduralDayNightSkyRenderer] Created sky material from shader: Hidden/HDRP/Sky/ProceduralSkybox
+UnityEngine.Debug:Log (object)
+ProceduralDayNightSkyRenderer:Build () (at Assets/Scripts/ProceduralDayNightSkyRenderer.cs:68)
+UnityEngine.GUIUtility:ProcessEvent (int,intptr,bool&)
+
+--- [DEBUG UPDATE] Time: 0.89 ---
+UnityEngine.Debug:Log (object)
+DayNightCycleController:LogUpdateInfo () (at Assets/Scripts/DayNightCycleController.cs:203)
+DayNightCycleController:Update () (at Assets/Scripts/DayNightCycleController.cs:197)
+
+[DEBUG] Sun Direction: (0.00, -0.97, 0.23)
+UnityEngine.Debug:Log (object)
+DayNightCycleController:LogUpdateInfo () (at Assets/Scripts/DayNightCycleController.cs:208)
+DayNightCycleController:Update () (at Assets/Scripts/DayNightCycleController.cs:197)
+
+[DEBUG] Moon Direction: (0.00, 0.97, -0.23)
+UnityEngine.Debug:Log (object)
+DayNightCycleController:LogUpdateInfo () (at Assets/Scripts/DayNightCycleController.cs:209)
+DayNightCycleController:Update () (at Assets/Scripts/DayNightCycleController.cs:197)
+
+[DEBUG] Sun Height (Y): -0.97 (positive=day, negative=night)
+UnityEngine.Debug:Log (object)
+DayNightCycleController:LogUpdateInfo () (at Assets/Scripts/DayNightCycleController.cs:210)
+DayNightCycleController:Update () (at Assets/Scripts/DayNightCycleController.cs:197)
+
+[DEBUG] Auto Progress Time: True
+UnityEngine.Debug:Log (object)
+DayNightCycleController:LogUpdateInfo () (at Assets/Scripts/DayNightCycleController.cs:217)
+DayNightCycleController:Update () (at Assets/Scripts/DayNightCycleController.cs:197)
+
+--- [DEBUG UPDATE] Time: 0.93 ---
+UnityEngine.Debug:Log (object)
+DayNightCycleController:LogUpdateInfo () (at Assets/Scripts/DayNightCycleController.cs:203)
+DayNightCycleController:Update () (at Assets/Scripts/DayNightCycleController.cs:197)
+
+[DEBUG] Sun Direction: (0.00, -0.97, 0.24)
+UnityEngine.Debug:Log (object)
+DayNightCycleController:LogUpdateInfo () (at Assets/Scripts/DayNightCycleController.cs:208)
+DayNightCycleController:Update () (at Assets/Scripts/DayNightCycleController.cs:197)
+
+[DEBUG] Moon Direction: (0.00, 0.97, -0.24)
+UnityEngine.Debug:Log (object)
+DayNightCycleController:LogUpdateInfo () (at Assets/Scripts/DayNightCycleController.cs:209)
+DayNightCycleController:Update () (at Assets/Scripts/DayNightCycleController.cs:197)
+
+--- [DEBUG UPDATE] Time: 0.97 ---
+UnityEngine.Debug:Log (object)
+DayNightCycleController:LogUpdateInfo () (at Assets/Scripts/DayNightCycleController.cs:203)
+DayNightCycleController:Update () (at Assets/Scripts/DayNightCycleController.cs:197)
+
+[DEBUG] Sun Direction: (0.00, -0.97, 0.25)
+UnityEngine.Debug:Log (object)
+DayNightCycleController:LogUpdateInfo () (at Assets/Scripts/DayNightCycleController.cs:208)
+DayNightCycleController:Update () (at Assets/Scripts/DayNightCycleController.cs:197)
+
+[DEBUG] Moon Direction: (0.00, 0.97, -0.25)
+UnityEngine.Debug:Log (object)
+DayNightCycleController:LogUpdateInfo () (at Assets/Scripts/DayNightCycleController.cs:209)
+DayNightCycleController:Update () (at Assets/Scripts/DayNightCycleController.cs:197)
+
+--- [DEBUG UPDATE] Time: 1.01 ---
+UnityEngine.Debug:Log (object)
+DayNightCycleController:LogUpdateInfo () (at Assets/Scripts/DayNightCycleController.cs:203)
+DayNightCycleController:Update () (at Assets/Scripts/DayNightCycleController.cs:197)
+
+[DEBUG] Sun Direction: (0.00, -0.97, 0.26)
+UnityEngine.Debug:Log (object)
+DayNightCycleController:LogUpdateInfo () (at Assets/Scripts/DayNightCycleController.cs:208)
+DayNightCycleController:Update () (at Assets/Scripts/DayNightCycleController.cs:197)
+
+[DEBUG] Moon Direction: (0.00, 0.97, -0.26)
+UnityEngine.Debug:Log (object)
+DayNightCycleController:LogUpdateInfo () (at Assets/Scripts/DayNightCycleController.cs:209)
+DayNightCycleController:Update () (at Assets/Scripts/DayNightCycleController.cs:197)
+
+--- [DEBUG UPDATE] Time: 1.05 ---
+UnityEngine.Debug:Log (object)
+DayNightCycleController:LogUpdateInfo () (at Assets/Scripts/DayNightCycleController.cs:203)
+DayNightCycleController:Update () (at Assets/Scripts/DayNightCycleController.cs:197)
+
+[DEBUG] Sun Direction: (0.00, -0.96, 0.27)
+UnityEngine.Debug:Log (object)
+DayNightCycleController:LogUpdateInfo () (at Assets/Scripts/DayNightCycleController.cs:208)
+DayNightCycleController:Update () (at Assets/Scripts/DayNightCycleController.cs:197)
+
+[DEBUG] Moon Direction: (0.00, 0.96, -0.27)
+UnityEngine.Debug:Log (object)
+DayNightCycleController:LogUpdateInfo () (at Assets/Scripts/DayNightCycleController.cs:209)
+DayNightCycleController:Update () (at Assets/Scripts/DayNightCycleController.cs:197)
+
+[DEBUG] Sun Height (Y): -0.96 (positive=day, negative=night)
+UnityEngine.Debug:Log (object)
+DayNightCycleController:LogUpdateInfo () (at Assets/Scripts/DayNightCycleController.cs:210)
+DayNightCycleController:Update () (at Assets/Scripts/DayNightCycleController.cs:197)
+
+--- [DEBUG UPDATE] Time: 1.09 ---
+UnityEngine.Debug:Log (object)
+DayNightCycleController:LogUpdateInfo () (at Assets/Scripts/DayNightCycleController.cs:203)
+DayNightCycleController:Update () (at Assets/Scripts/DayNightCycleController.cs:197)
+
+[DEBUG] Sun Direction: (0.00, -0.96, 0.28)
+UnityEngine.Debug:Log (object)
+DayNightCycleController:LogUpdateInfo () (at Assets/Scripts/DayNightCycleController.cs:208)
+DayNightCycleController:Update () (at Assets/Scripts/DayNightCycleController.cs:197)
+
+[DEBUG] Moon Direction: (0.00, 0.96, -0.28)
+UnityEngine.Debug:Log (object)
+DayNightCycleController:LogUpdateInfo () (at Assets/Scripts/DayNightCycleController.cs:209)
+DayNightCycleController:Update () (at Assets/Scripts/DayNightCycleController.cs:197)
+
+--- [DEBUG UPDATE] Time: 1.13 ---
+UnityEngine.Debug:Log (object)
+DayNightCycleController:LogUpdateInfo () (at Assets/Scripts/DayNightCycleController.cs:203)
+DayNightCycleController:Update () (at Assets/Scripts/DayNightCycleController.cs:197)
+
+[DEBUG] Sun Direction: (0.00, -0.96, 0.29)
+UnityEngine.Debug:Log (object)
+DayNightCycleController:LogUpdateInfo () (at Assets/Scripts/DayNightCycleController.cs:208)
+DayNightCycleController:Update () (at Assets/Scripts/DayNightCycleController.cs:197)
+
+[DEBUG] Moon Direction: (0.00, 0.96, -0.29)
+UnityEngine.Debug:Log (object)
+DayNightCycleController:LogUpdateInfo () (at Assets/Scripts/DayNightCycleController.cs:209)
+DayNightCycleController:Update () (at Assets/Scripts/DayNightCycleController.cs:197)
+
+--- [DEBUG UPDATE] Time: 1.17 ---
+UnityEngine.Debug:Log (object)
+DayNightCycleController:LogUpdateInfo () (at Assets/Scripts/DayNightCycleController.cs:203)
+DayNightCycleController:Update () (at Assets/Scripts/DayNightCycleController.cs:197)
+
+[DEBUG] Sun Direction: (0.00, -0.95, 0.30)
+UnityEngine.Debug:Log (object)
+DayNightCycleController:LogUpdateInfo () (at Assets/Scripts/DayNightCycleController.cs:208)
+DayNightCycleController:Update () (at Assets/Scripts/DayNightCycleController.cs:197)
+
+[DEBUG] Moon Direction: (0.00, 0.95, -0.30)
+UnityEngine.Debug:Log (object)
+DayNightCycleController:LogUpdateInfo () (at Assets/Scripts/DayNightCycleController.cs:209)
+DayNightCycleController:Update () (at Assets/Scripts/DayNightCycleController.cs:197)
+
+[DEBUG] Sun Height (Y): -0.95 (positive=day, negative=night)
+UnityEngine.Debug:Log (object)
+DayNightCycleController:LogUpdateInfo () (at Assets/Scripts/DayNightCycleController.cs:210)
+DayNightCycleController:Update () (at Assets/Scripts/DayNightCycleController.cs:197)
+
+--- [DEBUG UPDATE] Time: 1.21 ---
+UnityEngine.Debug:Log (object)
+DayNightCycleController:LogUpdateInfo () (at Assets/Scripts/DayNightCycleController.cs:203)
+DayNightCycleController:Update () (at Assets/Scripts/DayNightCycleController.cs:197)
+
+[DEBUG] Sun Direction: (0.00, -0.95, 0.31)
+UnityEngine.Debug:Log (object)
+DayNightCycleController:LogUpdateInfo () (at Assets/Scripts/DayNightCycleController.cs:208)
+DayNightCycleController:Update () (at Assets/Scripts/DayNightCycleController.cs:197)
+
+[DEBUG] Moon Direction: (0.00, 0.95, -0.31)
+UnityEngine.Debug:Log (object)
+DayNightCycleController:LogUpdateInfo () (at Assets/Scripts/DayNightCycleController.cs:209)
+DayNightCycleController:Update () (at Assets/Scripts/DayNightCycleController.cs:197)
+
+--- [DEBUG UPDATE] Time: 5.60 ---
+UnityEngine.Debug:Log (object)
+DayNightCycleController:LogUpdateInfo () (at Assets/Scripts/DayNightCycleController.cs:203)
+DayNightCycleController:Update () (at Assets/Scripts/DayNightCycleController.cs:197)
+
+[DEBUG] Sun Direction: (0.00, -0.10, 0.99)
+UnityEngine.Debug:Log (object)
+DayNightCycleController:LogUpdateInfo () (at Assets/Scripts/DayNightCycleController.cs:208)
+DayNightCycleController:Update () (at Assets/Scripts/DayNightCycleController.cs:197)
+
+[DEBUG] Moon Direction: (0.00, 0.10, -0.99)
+UnityEngine.Debug:Log (object)
+DayNightCycleController:LogUpdateInfo () (at Assets/Scripts/DayNightCycleController.cs:209)
+DayNightCycleController:Update () (at Assets/Scripts/DayNightCycleController.cs:197)
+
+[DEBUG] Sun Height (Y): -0.10 (positive=day, negative=night)
+UnityEngine.Debug:Log (object)
+DayNightCycleController:LogUpdateInfo () (at Assets/Scripts/DayNightCycleController.cs:210)
+DayNightCycleController:Update () (at Assets/Scripts/DayNightCycleController.cs:197)
+
+--- [DEBUG UPDATE] Time: 10.90 ---
+UnityEngine.Debug:Log (object)
+DayNightCycleController:LogUpdateInfo () (at Assets/Scripts/DayNightCycleController.cs:203)
+DayNightCycleController:Update () (at Assets/Scripts/DayNightCycleController.cs:197)
+
+[DEBUG] Sun Direction: (0.00, 0.96, 0.28)
+UnityEngine.Debug:Log (object)
+DayNightCycleController:LogUpdateInfo () (at Assets/Scripts/DayNightCycleController.cs:208)
+DayNightCycleController:Update () (at Assets/Scripts/DayNightCycleController.cs:197)
+
+[DEBUG] Moon Direction: (0.00, -0.96, -0.28)
+UnityEngine.Debug:Log (object)
+DayNightCycleController:LogUpdateInfo () (at Assets/Scripts/DayNightCycleController.cs:209)
+DayNightCycleController:Update () (at Assets/Scripts/DayNightCycleController.cs:197)
+
+[DEBUG] Sun Height (Y): 0.96 (positive=day, negative=night)
+UnityEngine.Debug:Log (object)
+DayNightCycleController:LogUpdateInfo () (at Assets/Scripts/DayNightCycleController.cs:210)
+DayNightCycleController:Update () (at Assets/Scripts/DayNightCycleController.cs:197)
+
+[DayNightController] Volume Profile does not have 'Procedural Day Night Sky' override! Add it via Add Override > Sky > Procedural Day Night Sky
+UnityEngine.Debug:LogError (object)
+DayNightCycleController:Start () (at Assets/Scripts/DayNightCycleController.cs:159)
+
+[DEBUG] ProceduralDayNightSkySettings not cached.
+UnityEngine.Debug:LogWarning (object)
+DayNightCycleController:LogUpdateInfo () (at Assets/Scripts/DayNightCycleController.cs:214)
+DayNightCycleController:Update () (at Assets/Scripts/DayNightCycleController.cs:197)
+

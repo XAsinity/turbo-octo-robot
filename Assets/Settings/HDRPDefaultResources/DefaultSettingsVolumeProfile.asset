@@ -762,6 +762,11 @@ MonoBehaviour:
   m_RayMaxIterationsRT:
     m_OverrideState: 1
     m_Value: 48
+  adaptiveProbeVolumesLayerMask:
+    m_OverrideState: 1
+    m_Value:
+      serializedVersion: 0
+      m_Bits: 1
 --- !u!114 &-758833350353230868
 MonoBehaviour:
   m_ObjectHideFlags: 3
@@ -890,6 +895,143 @@ MonoBehaviour:
   - {fileID: 1918101770842916632}
   - {fileID: -6540514111184067192}
   - {fileID: 2044197306030878128}
+  - {fileID: 376594750295540522}
+--- !u!114 &376594750295540522
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ad2192a77f116874c96e98e5c8cb61bf, type: 3}
+  m_Name: ProceduralDayNightSkySettings
+  m_EditorClassIdentifier: Assembly-CSharp::ProceduralDayNightSkySettings
+  active: 1
+  rotation:
+    m_OverrideState: 1
+    m_Value: 0
+  skyIntensityMode:
+    m_OverrideState: 1
+    m_Value: 0
+  exposure:
+    m_OverrideState: 1
+    m_Value: 0
+  multiplier:
+    m_OverrideState: 1
+    m_Value: 1
+  upperHemisphereLuxValue:
+    m_OverrideState: 1
+    m_Value: 1
+  upperHemisphereLuxColor:
+    m_OverrideState: 1
+    m_Value: {x: 0, y: 0, z: 0}
+  desiredLuxValue:
+    m_OverrideState: 1
+    m_Value: 20000
+  updateMode:
+    m_OverrideState: 1
+    m_Value: 0
+  updatePeriod:
+    m_OverrideState: 1
+    m_Value: 0
+  includeSunInBaking:
+    m_OverrideState: 1
+    m_Value: 0
+  sunColor:
+    m_OverrideState: 1
+    m_Value: {r: 1, g: 0.95, b: 0.8, a: 1}
+  sunSize:
+    m_OverrideState: 1
+    m_Value: 0.04
+  sunIntensity:
+    m_OverrideState: 1
+    m_Value: 1.5
+  sunGlowSize:
+    m_OverrideState: 1
+    m_Value: 0.5
+  sunGlowIntensity:
+    m_OverrideState: 1
+    m_Value: 2
+  moonColor:
+    m_OverrideState: 1
+    m_Value: {r: 0.8, g: 0.85, b: 1, a: 1}
+  moonSize:
+    m_OverrideState: 1
+    m_Value: 0.03
+  moonIntensity:
+    m_OverrideState: 1
+    m_Value: 1
+  moonGlow:
+    m_OverrideState: 1
+    m_Value: 0.3
+  dayTopColor:
+    m_OverrideState: 1
+    m_Value: {r: 0.4, g: 0.7, b: 1, a: 1}
+  dayBottomColor:
+    m_OverrideState: 1
+    m_Value: {r: 0.7, g: 0.85, b: 1, a: 1}
+  nightTopColor:
+    m_OverrideState: 1
+    m_Value: {r: 0.02, g: 0.02, b: 0.05, a: 1}
+  nightBottomColor:
+    m_OverrideState: 1
+    m_Value: {r: 0.05, g: 0.05, b: 0.1, a: 1}
+  horizonColor:
+    m_OverrideState: 1
+    m_Value: {r: 1, g: 0.6, b: 0.4, a: 1}
+  horizonBlend:
+    m_OverrideState: 1
+    m_Value: 0.3
+  skyIntensity:
+    m_OverrideState: 1
+    m_Value: 1
+  starDensity:
+    m_OverrideState: 1
+    m_Value: 1000
+  starSize:
+    m_OverrideState: 1
+    m_Value: 0.003
+  starBrightness:
+    m_OverrideState: 1
+    m_Value: 2
+  starTwinkleSpeed:
+    m_OverrideState: 1
+    m_Value: 1
+  starColorVariation:
+    m_OverrideState: 1
+    m_Value: 0.5
+  starFadeStart:
+    m_OverrideState: 1
+    m_Value: 0.3
+  starFadeEnd:
+    m_OverrideState: 1
+    m_Value: 0.6
+  milkyWayIntensity:
+    m_OverrideState: 1
+    m_Value: 1.5
+  milkyWayColor:
+    m_OverrideState: 1
+    m_Value: {r: 0.5, g: 0.6, b: 0.8, a: 1}
+  milkyWayDensity:
+    m_OverrideState: 1
+    m_Value: 0.8
+  milkyWayRotation:
+    m_OverrideState: 1
+    m_Value: 45
+  milkyWayWidth:
+    m_OverrideState: 1
+    m_Value: 0.6
+  sunDirection:
+    m_OverrideState: 1
+    m_Value: {x: 0, y: 0.5, z: 0.5}
+  moonDirection:
+    m_OverrideState: 1
+    m_Value: {x: 0, y: -0.5, z: -0.5}
+  atmosphereThickness:
+    m_OverrideState: 1
+    m_Value: 1
 --- !u!114 &448115243408767295
 MonoBehaviour:
   m_ObjectHideFlags: 3
